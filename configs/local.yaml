@@ -1,0 +1,20 @@
+app:
+  name: go-api-template
+  environment: local
+http:
+  host: 0.0.0.0
+  port: 8080
+  readtimeout: 5s
+  writetimeout: 10s
+  shutdowntimeout: 10s
+database:
+  enabled: false
+  driver: postgres
+  dsn: ""
+  maxopenconnections: 20
+features:
+  jwt: { enabled: false }
+  redis: { enabled: false }
+  kafka: { enabled: false }
+  grpc: { enabled: false }
+  cloud: { provider: none }

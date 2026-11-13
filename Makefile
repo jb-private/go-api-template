@@ -1,0 +1,16 @@
+GO ?= go
+.PHONY: fmt vet test test-race build run generate
+fmt:
+	gofmt -w $$(find . -name '*.go' -type f)
+vet:
+	$(GO) vet ./...
+test:
+	$(GO) test ./...
+test-race:
+	$(GO) test -race ./...
+build:
+	$(GO) build ./...
+run:
+	$(GO) run ./cmd/api
+generate:
+	$(GO) generate ./...
